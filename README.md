@@ -1,4 +1,4 @@
-# 🤖 AI Pipeline Project - Smart RAG & Weather Agent
+#  Smart RAG & Weather Agent
 
 <div align="center">
 
